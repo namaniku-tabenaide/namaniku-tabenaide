@@ -4,6 +4,9 @@
 <meta charset="UTF-8" />
 <title>調理済み生肉!</title>
 <style>
+* {
+  text-align: center;
+}
 .moai-game {
   font-family: "Helvetica Neue", Arial, sans-serif;
   text-align: center;
@@ -12,7 +15,6 @@
   padding: 30px;
   border-radius: 16px;
   max-width: 440px;
-  margin: 40px auto;
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
   border: 2px solid #333;
 }
@@ -107,47 +109,57 @@
 <body>
     <div class="moai-game">
       <h2>🗿 モアイ機嫌取りゾーン 🗿</h2>
-
       <!-- 状態を記憶するラジオボタン群（DOM構造として画面より上に配置） -->
       <input type="radio" name="moai-state" id="s1" checked />
       <input type="radio" name="moai-state" id="s2" />
       <input type="radio" name="moai-state" id="s3" />
       <input type="radio" name="moai-state" id="s4" />
-
       <!-- パターン1：初期状態 -->
       <div class="state screen-1">
         <div class="moai-face">🗿</div>
         <div class="message">モアイは無言でこちらを見つめている。<br />ただただ、風の音が響いている……。</div>
       </div>
-
       <!-- パターン2：石を捧げる -->
       <div class="state screen-2">
         <div class="moai-face">🗿✨</div>
         <div class="message">川原の石をそっと捧げてみた。<br />モアイの目がわずかに輝いた気がする！</div>
       </div>
-
       <!-- パターン3：鼻をほじる -->
       <div class="state screen-3">
         <div class="moai-face">🌋😠🌋</div>
         <div class="message">なんと、モアイの鼻をほじってしまった！<br />激怒したモアイによって島が噴火した。</div>
       </div>
-
       <!-- パターン4：褒めちぎる -->
       <div class="state screen-4">
-        <div class="moai-face">🕺🗿💃</div>
+        <div class="moai-face">🕺<span class="audio-trigger" id="playText">🗿</span>💃</div>
         <div class="message">
-          「彫刻のラインが美しすぎます！」と褒めちぎった。<br />モアイが歓喜のあまり踊り出した！
+          「彫刻のラインが美しすぎます！」と褒めちぎった。<br />モアイが歓喜のあまり踊り出した！<br>
+          <audio id="myAudio" src="https://www.myinstants.com/media/sounds/1-000-000-000-iq.mp3" preload="auto"></audio>
+          <script>
+            const playText = document.getElementById('playText');
+            const myAudio = document.getElementById('myAudio');
+
+            playText.addEventListener('click', function() {
+              // 音声が再生中の場合でも、クリックするたびに最初から再生し直す
+              myAudio.currentTime = 0;
+            
+              // 音声を再生する
+              myAudio.play().catch(error => {
+                console.log("再生に失敗しました:", error);
+              });
+            });
+          </script>
         </div>
       </div>
-
       <!-- プレイヤーがクリックするボタン（実際は label タグ） -->
       <div class="controls">
         <label for="s1">放置する</label>
         <label for="s2">石を捧げる</label>
         <label for="s3">鼻をほじる</label>
         <label for="s4">褒めちぎる</label>
+        
       </div>
+      <p>↑時代はバイブコーディングかも</p>
     </div>
-    <p>↑時代はバイブコーディングかも</p>
   </body>
 </html>
