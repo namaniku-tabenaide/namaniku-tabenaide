@@ -1,4 +1,4 @@
-＃おい！もれは調理済みの生肉だぞ🥩
+# おい！もれは調理済みの生肉だぞ🥩
 ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 
