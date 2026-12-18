@@ -1,7 +1,11 @@
-# おい！もれは調理済みの生肉だぞ🥩
-![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+# What should I write?
 
-- 💻 principally VRChatと THAT field类する space and に生息しています。
-- 🛠️ランダムなものをいじ interrる only astron
-- 🤖~~Recentローカル LLM に興味がanosの INTERN?~~
+| Category | Status |
+| :--- | :--- |
+| **🏠 Habitat** | Primarily inhabits **VRChat** and its surrounding spaces. |
+| **🎧 Hobby** | Game / Scrolling TL / Coding|
+| **🎮 Game** | VRChat / VALORANT / Minecraft |
+| **🛠️ Skills** | Feeling like there's nothing I can do... |
+| **💭 Interest** | LLM / FPS / VRChat / Money|
+| **🥩 Condition** | Cooked (But it’s **raw** meat.) |
+| **🛜SNS** | <a href="https://x.com/cooked_raw_meat">![X](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)</a> <a href="https://github.com/namaniku-tabenaide">![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)</a>
